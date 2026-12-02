@@ -368,6 +368,23 @@
       "row": 8
     },
     {
+      "id": "evt-2026-i016-birthday",
+      "year": 2026,
+      "characters": [
+        "i016-1-c"
+      ],
+      "title": "生日快樂",
+      "body": "「……戴夫，我想回家。」\n\n「我想回家了。」",
+      "links": [
+        {
+          "label": "文章－回家",
+          "url": "https://www.plurk.com/p/3jec6nmzjf"
+        }
+      ],
+      "tone": "moss",
+      "row": 9
+    },
+    {
       "id": "evt-2026-common-birthday",
       "year": 2026,
       "characters": [
@@ -509,6 +526,23 @@
       "row": 14
     },
     {
+      "id": "evt-2026-i065-kindess",
+      "year": 2026,
+      "characters": [
+        "i065-1"
+      ],
+      "title": "善良",
+      "body": "淑芬伸手替凱西把睡衣後頭的動物造型連帽戴上，然後拍拍對方肩膀。\n\n若是在原本的世界，不會有陌生人能讓她這樣信任。\n\n若是在原本的世界，不會有陌生人能這樣溫柔待她。",
+      "links": [
+        {
+          "label": "交流－善良 feat.武淑芬",
+          "url": "https://www.plurk.com/p/3jfkome7q2"
+        }
+      ],
+      "tone": "amber",
+      "row": 15
+    },
+    {
       "id": "evt-2026-common-hideseek",
       "year": 2026,
       "characters": [
@@ -524,438 +558,113 @@
         }
       ],
       "tone": "shared",
-      "row": 15
+      "row": 16
     },
     {
-      "id": "evt-2026-i065-cupnoodle",
+      "id": "evt-2026-i065-apart",
       "year": 2026,
       "characters": [
         "i065-1"
       ],
-      "title": "門廊的泡麵",
-      "body": "淑芬不知道那是不是某種保護自己不受傷的習慣，但在淑芬這樣的旁人看來⋯⋯總感覺被什麼梗住了。\n\n「晚安。祝好夢。」",
+      "title": "獨行於夜晚",
+      "body": "在母親的世界，她的孩子在樂園跟她失散。\n而在兒子的世界，他的母親在四年前過世。\n他們不是彼此世界中的那個人，但他們依舊是母親跟兒子。\n\n淑芬不知道那是不是某種保護自己不受傷的習慣，但在淑芬這樣的旁人看來⋯⋯總感覺被什麼梗住了。\n「晚安。祝好夢。」",
       "links": [
+        {
+          "label": "交流－母子談話 feat.佐里",
+          "url": "https://www.plurk.com/p/3jectrhu4b"
+        },
         {
           "label": "交流－暮影魚肉口味泡麵 feat.武淑芬",
           "url": "https://www.plurk.com/p/3jdghci9qt"
         }
       ],
       "tone": "amber",
-      "row": 16
+      "row": 17
     },
     {
-      "id": "evt-2001-i016-birth-tmp2",
-      "year": 2001,
-      "characters": [
-        "i016-2"
-      ],
-      "title": "戴維德出生",
-      "body": "戴雅娜在跟盧卡斯生下他以前，他們的家裡就有隻毛蓬蓬的灰白貓咪。\n\n比他大幾歲的貓咪不僅長得比他可愛，還比他早學會撒嬌，連叫聲都比較動人。\n\n他還小的時候，對此恨得牙癢癢！",
-      "links": [
-        {
-          "label": "文章－不明白的事",
-          "url": "https://www.plurk.com/p/3jajm3cpqb"
-        }
-      ],
-      "temporary": true
-    },
-    {
-      "id": "evt-2008-i016-childhood-tmp2",
-      "year": 2008,
-      "characters": [
-        "i016-2"
-      ],
-      "title": "貓咪過世",
-      "body": "一包小熊軟糖售價九九美分，就是零點九九美元。\n\n一包小熊軟糖買回來零點六美元，所以賣一包小熊軟糖可以賺零點三九美元。\n\n想裝電梯，戴維德家要賣十七萬九千四百八十八包小熊軟糖。",
-      "links": [
-        {
-          "label": "文章－不明白的事",
-          "url": "https://www.plurk.com/p/3jajm3cpqb"
-        }
-      ],
-      "temporary": true
-    },
-    {
-      "id": "evt-2011-i065-birth-tmp2",
-      "year": 2011,
-      "characters": [
-        "i065-2"
-      ],
-      "title": "凱西出生",
-      "body": "她是第三個孩子，所以取名Casey。\n\n「他們想養狗，但他們沒有錢，所以他們生個孩子再取狗的名字。」",
-      "row": 1,
-      "temporary": true
-    },
-    {
-      "id": "evt-2018-i065-childhood-tmp2",
-      "year": 2018,
-      "endYear": 2019,
-      "characters": [
-        "i065-2"
-      ],
-      "title": "布莉姬被安置",
-      "body": "女孩將氣泡水放上櫃台，再放下零錢。\n\n她沒把她包在棒球外套內側的餅乾拿出來一起結帳。",
-      "links": [
-        {
-          "label": "文章－雜糧餅乾",
-          "url": "https://www.plurk.com/p/3ja8339imw"
-        }
-      ],
-      "temporary": true
-    },
-    {
-      "id": "evt-2025-common-lucas-tmp2",
-      "year": 2025,
-      "characters": [
-        "i016-2",
-        "i016-2-c",
-        "i065-2",
-        "i065-2-d"
-      ],
-      "title": "盧卡斯過世",
-      "body": "紀念盧卡斯．雷伊．菲格羅亞\n\n我們懷著極度悲痛的心情通知，盧卡斯已經離世。\n\n店將休業至另行通知。\n\n戴維德．雷伊．菲格羅亞",
-      "tone": "shared",
-      "row": 1,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-common-into-tmp2",
+      "id": "evt-2026-i065-apart2",
       "year": 2026,
       "characters": [
-        "i016-2",
-        "i016-2-c",
-        "i065-2",
-        "i065-2-d"
+        "i065-1"
       ],
-      "title": "遊樂園約會的周日",
-      "body": "手中的票券失去一角再回到手上。\n\n三棍通道閘往前轉三分之一圈，人就到了另一個世界。\n\n熱鬧歡快的音樂吞掉了所有離得比較遠的聲音，在這般吵雜的地方意外地塑造出了一種只有自己與親近之人的狹隘感。\n\n戴維德摘了凱西頭上的黑貓髮箍，到貝瑟妮茶館外圍能看見飛天試煉遊戲區的長椅坐著。\n\n走向排隊隊伍的凱西一個勁地回頭看戴維德，直到看不見為止。",
+      "title": "獨行於白天",
+      "body": "凱西在車體側邊找到了安全開關——就像戴維德說過的，這種器材通常都有的，只是不會設在乘客自己能碰到的位置上。\n\n「那你呢？你又會想向他人傳遞什麼？」\n「只要我喜歡的人知道我很喜歡他們，這樣就好了。」",
       "links": [
         {
-          "label": "交流－遊樂園約會的周日",
-          "url": "https://www.plurk.com/p/3jb2laqnlv"
-        }
-      ],
-      "tone": "shared",
-      "row": 1,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-i016-unlucky-tmp2",
-      "year": 2026,
-      "characters": [
-        "i016-2"
-      ],
-      "title": "分散、尋找凱西",
-      "body": "「武淑芬，來自台灣。」\n\n「……戴維德、戴夫，都行啦……我從紐約來的。」\n\n「英文講得挺好的嘛……我記住你了。」以後下地獄時要跟魔鬼報誰的名字算帳什麼的！",
-      "links": [
+          "label": "交流－一名男子塞在遊樂車裡…… feat.蜥蜴",
+          "url": "https://www.plurk.com/p/3je24phk9z"
+        },
         {
-          "label": "交流－時運不濟 feat.武淑芬",
-          "url": "https://www.plurk.com/p/3jbcafb2ki"
-        }
-      ],
-      "tone": "moss",
-      "row": 2,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-i065-searching-tmp2",
-      "year": 2026,
-      "characters": [
-        "i065-2"
-      ],
-      "title": "分散、尋找戴維德",
-      "body": "不要理戴面具的人，不要理布偶，不要理不認識的人。\n\n這都不是問題，凱西不習慣也不打算跟人求助。\n\n她會自己找到戴維德。",
-      "links": [
-        {
-          "label": "文章－她會自己找到戴維德",
-          "url": "https://www.plurk.com/p/3jb4olgjd1"
+          "label": "交流－尋找文字 feat.K10228519X",
+          "url": "https://www.plurk.com/p/3jd6nvoiz4"
         }
       ],
       "tone": "amber",
-      "row": 2,
-      "temporary": true
+      "row": 18
     },
     {
-      "id": "evt-2026-common-meet-tmp2",
+      "id": "evt-2026-i065-phone",
       "year": 2026,
       "characters": [
-        "i016-2",
-        "i065-2"
+        "i065-1"
       ],
-      "title": "會合",
-      "body": "「也可能都在說謊？」\n\n「但他們有睡前的熱牛奶耶。」\n\n「熱牛奶不重要吧！這種時候還關心有沒有牛奶嗎！」",
+      "title": "叢林的電話亭",
+      "body": "她不知道自己來這裡是想找什麼。\n\n她想找的，是在這裡找不到的東西。\n\n「……能、聽到我的聲音嗎？戴夫……」",
       "links": [
         {
-          "label": "交流－歸途多舛",
-          "url": "https://www.plurk.com/p/3jbjqgo3e5"
-        }
-      ],
-      "tone": "shared",
-      "row": 3,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-i065-carbonara-tmp2",
-      "year": 2026,
-      "characters": [
-        "i065-2"
-      ],
-      "title": "卡邦尼殲滅戰",
-      "body": "『日後若有什麼需要幫助的可以儘管告訴我。』\n\n看著歐索魯的動作，凱西趕緊伸出手。\n\n畢竟還是孩子，凱西的手很暖。\n\n「那個、很高興認識你。」",
-      "links": [
+          "label": "交流－瓦解小鎮附近的紀念品店 feat.敄実",
+          "url": "https://www.plurk.com/p/3je2b9sx9z"
+        },
         {
-          "label": "交流－卡邦尼殲滅戰 feat.歐索魯",
-          "url": "https://www.plurk.com/p/3jbcg0f3xs"
+          "label": "交流－一個人熱騰騰的摔倒在地 feat.歐索魯",
+          "url": "https://www.plurk.com/p/3jefbgr3ig"
+        },
+        {
+          "label": "文章－直到那邊沒了聲音",
+          "url": "https://www.plurk.com/p/3jf77biuus"
         }
       ],
       "tone": "amber",
-      "row": 4,
-      "temporary": true
+      "row": 19
     },
     {
-      "id": "evt-2026-common-family-tmp2",
+      "id": "evt-2026-common-phone",
       "year": 2026,
       "characters": [
-        "i016-2",
-        "i065-2"
+        "i016-1",
+        "i065-1"
       ],
-      "title": "家人",
-      "body": "若非訂票時發現安妮斯朵拉樂園有活動優惠，遊樂設施似乎更受小孩子歡迎，戴維德當初就會選月神吧。\n\n有點年代，設備也不算新穎，但那裏有戴維德跟父母留下的回憶。\n\n他希望跟凱西的回憶也能加入其中。",
+      "title": "聲音",
+      "body": "凱西對平行世界的概念還不是很熟悉，但這件事情讓她既慶幸又難過——慶幸在這裡仍有人擁有跟她幾乎一樣的回憶，難過在這個世界的戴維德也一樣失去了盧卡斯。\n\n既然存在平行世界，就沒有盧卡斯還活著的世界嗎？",
       "links": [
         {
-          "label": "交流－家人",
-          "url": "https://www.plurk.com/p/3jcj8qnim4"
+          "label": "文章－聲音",
+          "url": "https://www.plurk.com/p/3jffilody8"
         }
       ],
       "tone": "shared",
-      "row": 11,
-      "temporary": true
+      "row": 20
     },
     {
-      "id": "evt-2026-common-beforedanger-tmp2",
+      "id": "evt-2026-i065-birdman",
       "year": 2026,
       "characters": [
-        "i016-2",
-        "i065-2"
+        "i065-1"
       ],
-      "title": "前夕",
-      "body": "討厭的夢，像是在昭告甚麼不好的事情就要發生了似地。\n\n恍惚中彷彿聽見嘲諷的笑聲。",
+      "title": "SCALDED CAT",
+      "body": "水順著它的軀殼往下流，淌過臂膀、淌過手腕、淌過冰錐，啪答。\n\n水向下匯聚在它的腳邊，寒意卻是從她的腳邊爬了上來。\n\n她得跑起來，現在，立刻。",
       "links": [
         {
-          "label": "交流－前夕",
-          "url": "https://www.plurk.com/p/3jd3ndoxkx"
-        }
-      ],
-      "tone": "shared",
-      "row": 13,
-      "temporary": true
-    },
-    {
-      "id": "evt-2001-i016-birth-tmp3",
-      "year": 2001,
-      "characters": [
-        "i016-3"
-      ],
-      "title": "戴維德出生",
-      "body": "戴雅娜在跟盧卡斯生下他以前，他們的家裡就有隻毛蓬蓬的灰白貓咪。\n\n比他大幾歲的貓咪不僅長得比他可愛，還比他早學會撒嬌，連叫聲都比較動人。\n\n他還小的時候，對此恨得牙癢癢！",
-      "links": [
+          "label": "文章－SCALDED CAT 前篇",
+          "url": "https://www.plurk.com/p/3jgah931cu"
+        },
         {
-          "label": "文章－不明白的事",
-          "url": "https://www.plurk.com/p/3jajm3cpqb"
-        }
-      ],
-      "temporary": true
-    },
-    {
-      "id": "evt-2008-i016-childhood-tmp3",
-      "year": 2008,
-      "characters": [
-        "i016-3"
-      ],
-      "title": "貓咪過世",
-      "body": "一包小熊軟糖售價九九美分，就是零點九九美元。\n\n一包小熊軟糖買回來零點六美元，所以賣一包小熊軟糖可以賺零點三九美元。\n\n想裝電梯，戴維德家要賣十七萬九千四百八十八包小熊軟糖。",
-      "links": [
-        {
-          "label": "文章－不明白的事",
-          "url": "https://www.plurk.com/p/3jajm3cpqb"
-        }
-      ],
-      "temporary": true
-    },
-    {
-      "id": "evt-2011-i065-birth-tmp3",
-      "year": 2011,
-      "characters": [
-        "i065-3"
-      ],
-      "title": "凱西出生",
-      "body": "她是第三個孩子，所以取名Casey。\n\n「他們想養狗，但他們沒有錢，所以他們生個孩子再取狗的名字。」",
-      "row": 1,
-      "temporary": true
-    },
-    {
-      "id": "evt-2018-i065-childhood-tmp3",
-      "year": 2018,
-      "endYear": 2019,
-      "characters": [
-        "i065-3"
-      ],
-      "title": "布莉姬被安置",
-      "body": "女孩將氣泡水放上櫃台，再放下零錢。\n\n她沒把她包在棒球外套內側的餅乾拿出來一起結帳。",
-      "links": [
-        {
-          "label": "文章－雜糧餅乾",
-          "url": "https://www.plurk.com/p/3ja8339imw"
-        }
-      ],
-      "temporary": true
-    },
-    {
-      "id": "evt-2025-common-lucas-tmp3",
-      "year": 2025,
-      "characters": [
-        "i016-3",
-        "i016-3-c",
-        "i065-3",
-        "i065-3-d"
-      ],
-      "title": "盧卡斯過世",
-      "body": "紀念盧卡斯．雷伊．菲格羅亞\n\n我們懷著極度悲痛的心情通知，盧卡斯已經離世。\n\n店將休業至另行通知。\n\n戴維德．雷伊．菲格羅亞",
-      "tone": "shared",
-      "row": 1,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-common-into-tmp3",
-      "year": 2026,
-      "characters": [
-        "i016-3",
-        "i016-3-c",
-        "i065-3",
-        "i065-3-d"
-      ],
-      "title": "遊樂園約會的周日",
-      "body": "手中的票券失去一角再回到手上。\n\n三棍通道閘往前轉三分之一圈，人就到了另一個世界。\n\n熱鬧歡快的音樂吞掉了所有離得比較遠的聲音，在這般吵雜的地方意外地塑造出了一種只有自己與親近之人的狹隘感。\n\n戴維德摘了凱西頭上的黑貓髮箍，到貝瑟妮茶館外圍能看見飛天試煉遊戲區的長椅坐著。\n\n走向排隊隊伍的凱西一個勁地回頭看戴維德，直到看不見為止。",
-      "links": [
-        {
-          "label": "交流－遊樂園約會的周日",
-          "url": "https://www.plurk.com/p/3jb2laqnlv"
-        }
-      ],
-      "tone": "shared",
-      "row": 1,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-i016-unlucky-tmp3",
-      "year": 2026,
-      "characters": [
-        "i016-3"
-      ],
-      "title": "分散、尋找凱西",
-      "body": "「武淑芬，來自台灣。」\n\n「……戴維德、戴夫，都行啦……我從紐約來的。」\n\n「英文講得挺好的嘛……我記住你了。」以後下地獄時要跟魔鬼報誰的名字算帳什麼的！",
-      "links": [
-        {
-          "label": "交流－時運不濟 feat.武淑芬",
-          "url": "https://www.plurk.com/p/3jbcafb2ki"
-        }
-      ],
-      "tone": "moss",
-      "row": 2,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-i065-searching-tmp3",
-      "year": 2026,
-      "characters": [
-        "i065-3"
-      ],
-      "title": "分散、尋找戴維德",
-      "body": "不要理戴面具的人，不要理布偶，不要理不認識的人。\n\n這都不是問題，凱西不習慣也不打算跟人求助。\n\n她會自己找到戴維德。",
-      "links": [
-        {
-          "label": "文章－她會自己找到戴維德",
-          "url": "https://www.plurk.com/p/3jb4olgjd1"
+          "label": "文章－SCALDED CAT 後篇",
+          "url": "https://www.plurk.com/p/3jgpigo5jb"
         }
       ],
       "tone": "amber",
-      "row": 2,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-common-meet-tmp3",
-      "year": 2026,
-      "characters": [
-        "i016-3",
-        "i065-3"
-      ],
-      "title": "會合",
-      "body": "「也可能都在說謊？」\n\n「但他們有睡前的熱牛奶耶。」\n\n「熱牛奶不重要吧！這種時候還關心有沒有牛奶嗎！」",
-      "links": [
-        {
-          "label": "交流－歸途多舛",
-          "url": "https://www.plurk.com/p/3jbjqgo3e5"
-        }
-      ],
-      "tone": "shared",
-      "row": 3,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-i065-carbonara-tmp3",
-      "year": 2026,
-      "characters": [
-        "i065-3"
-      ],
-      "title": "卡邦尼殲滅戰",
-      "body": "『日後若有什麼需要幫助的可以儘管告訴我。』\n\n看著歐索魯的動作，凱西趕緊伸出手。\n\n畢竟還是孩子，凱西的手很暖。\n\n「那個、很高興認識你。」",
-      "links": [
-        {
-          "label": "交流－卡邦尼殲滅戰 feat.歐索魯",
-          "url": "https://www.plurk.com/p/3jbcg0f3xs"
-        }
-      ],
-      "tone": "amber",
-      "row": 4,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-common-family-tmp3",
-      "year": 2026,
-      "characters": [
-        "i016-3",
-        "i065-3"
-      ],
-      "title": "家人",
-      "body": "若非訂票時發現安妮斯朵拉樂園有活動優惠，遊樂設施似乎更受小孩子歡迎，戴維德當初就會選月神吧。\n\n有點年代，設備也不算新穎，但那裏有戴維德跟父母留下的回憶。\n\n他希望跟凱西的回憶也能加入其中。",
-      "links": [
-        {
-          "label": "交流－家人",
-          "url": "https://www.plurk.com/p/3jcj8qnim4"
-        }
-      ],
-      "tone": "shared",
-      "row": 11,
-      "temporary": true
-    },
-    {
-      "id": "evt-2026-common-beforedanger-tmp3",
-      "year": 2026,
-      "characters": [
-        "i016-3",
-        "i065-3"
-      ],
-      "title": "前夕",
-      "body": "討厭的夢，像是在昭告甚麼不好的事情就要發生了似地。\n\n恍惚中彷彿聽見嘲諷的笑聲。",
-      "links": [
-        {
-          "label": "交流－前夕",
-          "url": "https://www.plurk.com/p/3jd3ndoxkx"
-        }
-      ],
-      "tone": "shared",
-      "row": 13,
-      "temporary": true
+      "row": 21
     }
   ]
 }
